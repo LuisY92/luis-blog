@@ -117,6 +117,6 @@ scripts/publish-obsidian.sh
 /usr/bin/python3 scripts/make-cover.py --og       # 重新生成站点分享图 og-cover.png
 ```
 
-发布脚本每次运行会为最新一篇生成一张，放在 `Hermes/outputs/轶群说封面/`，命令会打印文件路径。
+发布脚本每次运行会为最新一篇生成一张，放在 `Hermes/workspace/outputs/轶群说封面/`，命令会打印文件路径。
 `--long` / `--square` 另存为带后缀的文件，不会覆盖并排图。脚本依赖 Pillow，要用系统自带的
 `/usr/bin/python3` 运行。

@@ -6,7 +6,7 @@
   scripts/make-cover.py --long        only the 2.35:1 panel (900x383 @2x)
   scripts/make-cover.py --square      only the 1:1 panel (383x383 @2x)
   scripts/make-cover.py --og          the site-wide share image (static/images/brand/og-cover.png)
-  --out DIR                           where post covers go (default: Hermes/outputs/轶群说封面)
+  --out DIR                           where post covers go (default: Hermes/workspace/outputs/轶群说封面)
 
 Default output is the two panels side by side: 2570x766 = [2.35:1 消息列表] | [1:1 转发卡片],
 each 766px tall with a light divider between them. 公众号 需要两种比例，后台只让上传一张图、
@@ -21,7 +21,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parent.parent
-DEFAULT_OUT = Path.home() / "Library/Mobile Documents/com~apple~CloudDocs/Hermes/outputs/轶群说封面"
+DEFAULT_OUT = Path.home() / "Library/Mobile Documents/com~apple~CloudDocs/Hermes/workspace/outputs/轶群说封面"
 OG_OUT = ROOT / "static/images/brand/og-cover.png"
 
 SONGTI = "/System/Library/Fonts/Supplemental/Songti.ttc"
